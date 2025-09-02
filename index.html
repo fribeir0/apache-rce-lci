@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>H4CK3R Z0N3</title>
+  <style>
+    body {
+      margin: 0;
+      background-color: #0f0f0f;
+      color: #00ff00;
+      font-family: 'Courier New', Courier, monospace;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      flex-direction: column;
+      overflow-x: hidden;
+      padding: 20px;
+    }
+
+    h1 {
+      font-size: 2.5rem;
+      margin-bottom: 20px;
+      text-shadow: 0 0 10px #00ff00;
+      animation: glow 2s ease-in-out infinite alternate;
+    }
+
+    .terminal {
+      background-color: #111;
+      border: 1px solid #00ff00;
+      padding: 20px;
+      max-width: 800px;
+      width: 100%;
+      box-shadow: 0 0 20px #00ff0077;
+      border-radius: 10px;
+      overflow-y: auto;
+      max-height: 70vh;
+    }
+
+    .line {
+      margin: 10px 0;
+      white-space: pre-wrap;
+    }
+
+    @keyframes glow {
+      from {
+        text-shadow: 0 0 10px #00ff00;
+      }
+      to {
+        text-shadow: 0 0 20px #00ff00, 0 0 30px #00ff00;
+      }
+    }
+
+    @media (max-width: 600px) {
+      h1 {
+        font-size: 2rem;
+      }
+      .terminal {
+        padding: 15px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <h1>H4CK3R Z0N3</h1>
+  <div class="terminal">
+    <div class="line">┌──(root💀pwnbox)-[~/lab]</div>
+    <div class="line">└─$ whoami</div>
+    <div class="line">root</div>
+
+    <div class="line">└─$ echo "We are the silent resistance."</div>
+    <div class="line">We are the silent resistance.</div>
+
+    <div class="line">└─$ echo "The system was never secure."</div>
+    <div class="line">The system was never secure.</div>
+
+    <div class="line">└─$ echo "Access granted... but at what cost?"</div>
+    <div class="line">Access granted... but at what cost?</div>
+
+    <div class="line">└─$ echo "Hack the planet!"</div>
+    <div class="line">Hack the planet!</div>
+
+    <div class="line">└─$ nc -lvnp 1337</div>
+    <div class="line">Listening on [0.0.0.0] (family 0, port 1337)</div>
+    <div class="line">Connection from 192.168.1.42 port 1337 [tcp/*] accepted</div>
+
+    <div class="line">└─$ echo "We're in."</div>
+    <div class="line">We're in.</div>
+  </div>
+</body>
+</html>
+
